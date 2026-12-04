@@ -32,6 +32,16 @@ map("n", "<leader>?kn", "<cmd>new|pu=execute('nmap')<CR>", {noremap=true, silent
 map("n", "<leader>?ki", "<cmd>new|pu=execute('imap')<CR>", {noremap=true, silent=true,desc="Dump insert keymaps to new buffer"})
 map("n", "<leader>?kv", "<cmd>new|pu=execute('vmap')<CR>", {noremap=true, silent=true,desc="Dump visual keymaps to new buffer"})
 
+-- Scroll up/down
+map("n", "<leader>j", "<C-d>zz", {noremap=true, silent=true,desc="Scroll down half of screen"})
+map("n", "<leader>k", "<C-u>zz", {noremap=true, silent=true,desc="Scroll up half of screen"})
+map("n", "zj", "<C-y>", {noremap=true, silent=true,desc="Scroll down one line"})
+map("n", "zk", "<C-e>", {noremap=true, silent=true,desc="Scroll up one line"})
+map("n", "zJ", "<C-d>", {noremap=true, silent=true,desc="Scroll down half of screen"})
+map("n", "zK", "<C-u>", {noremap=true, silent=true,desc="Scroll up half of screen"})
+map("n", "zf", "<C-d>", {noremap=true, silent=true,desc="Scroll down one screen"})
+map("n", "zb", "<C-u>", {noremap=true, silent=true,desc="Scroll up one screen"})
+
 if not vim.g.vscode then
   -- Move between windows/splits
   map("n", "<C-h>", "<C-w>h", {noremap=true, silent=true,desc="Move to window on left of current"})
@@ -55,6 +65,8 @@ if not vim.g.vscode then
   -- Manage Window Splits
   map("n", "<leader>wv", "<cmd>vnew<CR>", {silent=true,desc="Open new window to right (vertical)"})
   map("n", "<leader>wh", "<cmd>new<CR>", {silent=true,desc="Open new window below (horizontal)"})
+  map("n", "<leader>wc", "<C-w>c", {silent=true,desc="Close current window"})
+  map("n", "<leader>wo", "<C-w>o", {silent=true,desc="Close other window(s)"})
   map("n", "<leader>we", "<C-w>=", {silent=true,desc="Make windows equal"})
   map("n", "<leader>wr", "<C-w>r", {silent=true,desc="Move window to the right/down"})
   map("n", "<leader>wR", "<C-w>R", {silent=true,desc="Move window to the left/up"})
